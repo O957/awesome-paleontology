@@ -31,6 +31,7 @@ _A curated[^curation_details] list of awesome resources on paleontology[^definit
 4. [Neotoma Paleoecology Database](https://neotomadb.org/): Community-curated database for paleoecology with pollen, diatoms, ostracodes, vertebrates, and other proxy data.
 5. [Pangaea](https://www.pangaea.de/): Open access data publisher for earth and environmental sciences, including paleontological data.
 6. [Fossilworks](http://fossilworks.org/): Gateway to the Paleobiology Database with user-friendly interface and enhanced search features.
+7. [Deep Time Studio](https://www.deep-time-studio.com/): Free visual database of 3,524 fossil taxa with specimen photos, ages, distributions, and a PBDB-backed identification hub.
 
 ## Software & Analysis Tools
 
